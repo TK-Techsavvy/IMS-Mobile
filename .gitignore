@@ -1,3 +1,45 @@
+# Dependencies
+node_modules/
 
-# Local Expo configuration
+# Expo
 .expo/
+.expo-shared/
+dist/
+web-build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Android credentials
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+credentials.json
+
+# Build files
+*.apk
+*.aab
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+.cache/
+tmp/
+temp/

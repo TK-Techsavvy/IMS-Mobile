@@ -1,0 +1,62 @@
+{
+    "expo": {
+        "name": "IMS Mobile",
+        "slug": "ims-mobile",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "automatic",
+        "scheme": "imsmobile",
+        "backgroundColor": "#F3F6FC",
+        "android": {
+            "package": "com.ims.mobile",
+            "versionCode": 2,
+            "adaptiveIcon": {
+                "backgroundColor": "#063B70"
+            },
+            "permissions": [
+                "android.permission.CAMERA"
+            ],
+            "blockedPermissions": [
+                "android.permission.RECORD_AUDIO"
+            ]
+        },
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.ims.mobile"
+        },
+        "plugins": [
+            "expo-secure-store",
+            "expo-sharing",
+            [
+                "expo-camera",
+                {
+                    "cameraPermission": "Allow IMS Mobile to scan medicine barcodes.",
+                    "recordAudioAndroid": false,
+                    "barcodeScannerEnabled": true
+                }
+            ],
+            "expo-sqlite",
+            "expo-font",
+            [
+                "expo-splash-screen",
+                {
+                    "backgroundColor": "#063B70",
+                    "resizeMode": "contain"
+                }
+            ],
+            [
+                "expo-build-properties",
+                {
+                    "android": {
+                        "usesCleartextTraffic": true
+                    }
+                }
+            ]
+        ],
+        "extra": {
+            "eas": {
+                "projectId": "c8442cc6-45a6-4c0d-be33-c498adda40c4"
+            }
+        }
+    }
+}
